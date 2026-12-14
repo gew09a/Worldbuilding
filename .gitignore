@@ -1,0 +1,4 @@
+# Obsidian state that is specific to one computer
+**/.obsidian/workspace*.json
+**/.obsidian/cache
+**/.trash/
