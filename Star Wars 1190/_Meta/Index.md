@@ -101,7 +101,7 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault.
 - [[New Sith Wars]] · X · 86
 - [[Old Sith Empire]] · L · 94
 - [[Pius Dea]] · L · 76
-- [[Rakata]] · L · 92
+- [[Rakata]] · L · 133
 - [[Revan]] · L · 92
 - [[Sacking of Coruscant]] · L · 77
 - [[Sictis Wars]] · L · 92
@@ -143,7 +143,7 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault.
 
 - [[House Mecetti]] · L · 81
 - [[House Pelagia]] · L · 72
-- [[Hutt]] · X · 179
+- [[Hutt]] · X · 222
 - [[Mandalorian]] · X · 147
 - [[Mercenary]] · X · 68
 - [[Pirate]] · X · 59
@@ -192,6 +192,60 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault.
 - [[Free Trader]] · X · 71
 - [[Galactic Basic]] · L · 46
 - [[Slavery]] · X · 75
+
+## Species
+
+- [[Anzati]] · L · 77
+- [[Aqualish]] · L · 47
+- [[Arkanian]] · L · 93
+- [[Besalisk]] · L · 73
+- [[Bith]] · L · 72
+- [[Bothan]] · L · 93
+- [[Cathar]] · L · 99
+- [[Cerean]] · L · 106
+- [[Devaronian]] · L · 112
+- [[Duros]] · L · 119
+- [[Echani]] · L · 100
+- [[Gamorrean]] · L · 125
+- [[Gand]] · L · 92
+- [[Gen'Dai]] · L · 92
+- [[Givin]] · L · 81
+- [[Gungan]] · L · 102
+- [[Ithorian]] · L · 104
+- [[Kel Dor]] · L · 114
+- [[Klatooinian]] · L · 76
+- [[Kubaz]] · L · 47
+- [[Massassi]] · L · 60
+- [[Miraluka]] · L · 86
+- [[Mirialan]] · L · 67
+- [[Mon Calamari]] · L · 115
+- [[Muun]] · L · 103
+- [[Nautolan]] · L · 84
+- [[Near-Human]] · L · 110
+- [[Neimoidian]] · L · 127
+- [[Nikto]] · L · 73
+- [[Pau'an]] · L · 68
+- [[Quarren]] · L · 77
+- [[Rodian]] · L · 107
+- [[Selkath]] · L · 87
+- [[Shi'ido]] · L · 93
+- [[Sith Pureblood]] · L · 114
+- [[Sullustan]] · L · 102
+- [[Togruta]] · L · 105
+- [[Toydarian]] · L · 83
+- [[Trandoshan]] · L · 118
+- [[Twi'lek]] · L · 214
+- [[Ubese]] · L · 107
+- [[Ugnaught]] · L · 46
+- [[Umbaran]] · L · 117
+- [[Verpine]] · L · 98
+- [[Vratix]] · L · 88
+- [[Weequay]] · L · 58
+- [[Whiphid]] · L · 70
+- [[Wookiee]] · L · 167
+- [[Zabrak]] · L · 128
+- [[Zelosian]] · L · 72
+- [[Zygerrian]] · X · 103
 
 ## Technology
 
@@ -301,7 +355,7 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault.
 ## _Meta
 
 - [[Timeline]] · X · 418
-- [[Vault Guide]] · X · 701
+- [[Vault Guide]] · X · 759
 - [[World Briefing]] · X · 3901
 
 ## New for this vault

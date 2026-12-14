@@ -1,5 +1,5 @@
 ---
-aliases: ["Umbaran", "Rootai"]
+aliases: ["Rootai"]
 lore: keyword
 basis: extrapolated
 ---

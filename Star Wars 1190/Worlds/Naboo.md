@@ -1,5 +1,4 @@
 ---
-aliases: ["Gungan"]
 lore: keyword
 basis: legends
 ---

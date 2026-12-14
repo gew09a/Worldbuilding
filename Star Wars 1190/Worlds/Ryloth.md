@@ -1,5 +1,4 @@
 ---
-aliases: ["Twi'lek"]
 lore: keyword
 basis: extrapolated
 ---

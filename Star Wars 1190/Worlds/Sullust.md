@@ -1,5 +1,4 @@
 ---
-aliases: ["Sullustan"]
 lore: keyword
 basis: extrapolated
 ---

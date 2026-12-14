@@ -1,5 +1,4 @@
 ---
-aliases: ["Arkanian"]
 lore: keyword
 basis: legends
 ---

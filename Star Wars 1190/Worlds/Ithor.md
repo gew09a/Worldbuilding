@@ -1,5 +1,4 @@
 ---
-aliases: ["Ithorian"]
 lore: keyword
 basis: legends
 ---

@@ -16,6 +16,8 @@ How this vault is set up for the Writing App.
 
 **Phrase triggers.** Some notes fire on a phrase instead of a name. "With the Force" brings in Telekinesis; "through the Force" and "in the Force" bring in Force Sense. `Common Materials` fires on Earth words (steel, glass, paper, coffee) and supplies the in-world ones.
 
+**Species.** Each species has its own note in `Species`, fired by its name: what its people look and sound like and what they are known for. Homeworld notes describe the place and fire on the world's name.
+
 **Triggers.** A keyword note fires on its file name, its `aliases`, or its `keys`. Matching ignores case, needs whole words, and accepts a plural or possessive ending. File names are singular for that reason (Hutt, Droid, Holocron).
 
 **No bare "Jedi", "Sith" or "Republic" triggers.** Those words appear in nearly every paragraph, so their basics live in the always-on notes and the keyword notes use narrower terms (Padawan, Sith Lord, Senate).
