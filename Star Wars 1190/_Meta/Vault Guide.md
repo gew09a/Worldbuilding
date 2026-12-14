@@ -10,7 +10,11 @@ How this vault is set up for the Writing App.
 
 **Dates.** Lore notes never say "BBY"; they count in years ago, so the model does not put out-of-world dating into prose. If you move the present, the "years ago" figures need the same shift. The Timeline note has every date in both forms.
 
-**Always-on notes.** The seven notes in `00 Always` carry `lore: always`. Together they cost about 750 tokens. Five describe the setting; `Jedi Character` and `Sith Character` tell the model how those people behave and speak. Everything else is `lore: keyword`.
+**Always-on notes.** The seven notes in `00 Always` carry `lore: always`. Together they cost about 750 tokens. Five describe the setting; `Jedi Character` and `Sith Character` say how those people behave and speak. Everything else is `lore: keyword`.
+
+**Sensory detail.** Notes on things that appear in scenes (lightsaber, armor, blaster, droid, technobeast and so on) have a second paragraph saying what the thing looks, sounds, smells and feels like. World, city and faction notes say what the place and its people look like. The folders `The Force`, `Combat`, `Daily Life` and `Places` hold notes of the same kind: what using the Force is like, how fights go, what ordinary objects are like, and what typical towns, strongholds, tombs and stations look like.
+
+**Phrase triggers.** Some notes fire on a phrase instead of a name. "With the Force" brings in Telekinesis; "through the Force" and "in the Force" bring in Force Sense. `Common Materials` fires on Earth words (steel, glass, paper, coffee) and supplies the in-world ones.
 
 **Triggers.** A keyword note fires on its file name, its `aliases`, or its `keys`. Matching ignores case, needs whole words, and accepts a plural or possessive ending. File names are singular for that reason (Hutt, Droid, Holocron).
 
