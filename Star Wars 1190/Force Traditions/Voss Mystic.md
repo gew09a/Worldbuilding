@@ -1,4 +1,5 @@
 ---
+aliases: ["Voss"]
 lore: keyword
 basis: extrapolated
 ---

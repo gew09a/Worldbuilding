@@ -249,7 +249,7 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault,
 
 ## Story
 
-- [[Story Situation]] · S · 122 · always
+- [[Story Situation]] · S · 123 · always
 
 ## Story/Background
 
@@ -268,7 +268,7 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault,
 
 ## Story/People
 
-- [[Aidren Voss]] · S · 246 · always
+- [[Aidren Calis]] · S · 246 · always
 - [[Baniss Drel]] · S · 84
 - [[Dav Merrow]] · S · 98
 - [[Hesk Varan]] · S · 147
