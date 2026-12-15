@@ -4,7 +4,7 @@ lore: off
 
 # Index
 
-Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault. Numbers are approximate tokens.
+Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault, S = story-specific. Numbers are approximate tokens.
 
 ## 00 Always
 
@@ -247,6 +247,60 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault.
 - [[Zelosian]] · L · 72
 - [[Zygerrian]] · X · 103
 
+## Story
+
+- [[Story Situation]] · S · 119 · always
+
+## Story/Background
+
+- [[Fall of Columex]] · S · 100
+- [[Hold Order]] · S · 98
+- [[Lantillies Convoy]] · S · 86
+- [[Retaking of Columex]] · S · 106
+
+## Story/Forces
+
+- [[Ardent Hope]] · S · 73
+- [[Brask Militia]] · S · 87
+- [[Clan Dhoruun]] · S · 129
+- [[Columex Vanguard]] · S · 125
+- [[Taanab Rifles]] · S · 113
+
+## Story/People
+
+- [[Baniss Drel]] · S · 84
+- [[Dav Merrow]] · S · 98
+- [[Hesk Varan]] · S · 147
+- [[Ilsa Verrane]] · S · 110
+- [[Irys Kael]] · S · 94
+- [[Jerrol Thane]] · S · 129
+- [[Jorrek Dhoruun]] · S · 114
+- [[Sael Karrow]] · S · 118
+- [[Sola Tarn]] · S · 104
+- [[Tav Kre'lya]] · S · 85
+- [[Toren Hallik]] · S · 190
+- [[Yaru Senn]] · S · 93
+
+## Story/Places
+
+- [[Boneyard]] · S · 79
+- [[Brask]] · S · 106
+- [[Columex Anchorage]] · S · 88
+- [[Gantry Field]] · S · 89
+- [[Harrow Run]] · S · 74
+- [[Orrin's Gate]] · S · 92
+- [[Ringwall]] · S · 93
+- [[Sawback Ridge]] · S · 93
+- [[Tamsin Camp]] · S · 117
+- [[Underworks]] · S · 99
+- [[Vesh Daro]] · S · 87
+
+## Story/_Author
+
+- [[Opening Outline]] · S · 577
+- [[Story Guide]] · S · 297
+- [[The Padawan]] · S · 196
+
 ## Technology
 
 - [[Bacta]] · X · 124
@@ -355,7 +409,7 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault.
 ## _Meta
 
 - [[Timeline]] · X · 418
-- [[Vault Guide]] · X · 759
+- [[Vault Guide]] · X · 862
 - [[World Briefing]] · X · 3901
 
 ## New for this vault

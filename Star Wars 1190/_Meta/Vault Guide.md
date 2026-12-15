@@ -18,6 +18,8 @@ How this vault is set up for the Writing App.
 
 **Species.** Each species has its own note in `Species`, fired by its name: what its people look and sound like and what they are known for. Homeworld notes describe the place and fire on the world's name.
 
+**Story folder.** Notes that belong to one particular plot live in `Story` and nowhere else: the local area, the people, the forces and the situation at the start. They carry `basis: story`. The world notes never refer to them, so the folder can be switched off, replaced or deleted without touching the world. `Story/_Author` holds notes for the author only, set to off.
+
 **Triggers.** A keyword note fires on its file name, its `aliases`, or its `keys`. Matching ignores case, needs whole words, and accepts a plural or possessive ending. File names are singular for that reason (Hutt, Droid, Holocron).
 
 **No bare "Jedi", "Sith" or "Republic" triggers.** Those words appear in nearly every paragraph, so their basics live in the always-on notes and the keyword notes use narrower terms (Padawan, Sith Lord, Senate).
