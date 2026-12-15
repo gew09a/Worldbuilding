@@ -288,17 +288,19 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault,
 - [[Columex Anchorage]] · S · 88
 - [[Gantry Field]] · S · 89
 - [[Harrow Run]] · S · 74
+- [[Hollowlands]] · S · 213
 - [[Orrin's Gate]] · S · 92
 - [[Ringwall]] · S · 93
 - [[Sawback Ridge]] · S · 93
 - [[Tamsin Camp]] · S · 117
-- [[Underworks]] · S · 99
+- [[Underworks]] · S · 182
 - [[Vesh Daro]] · S · 87
+- [[Waystone]] · S · 162
 
 ## Story/_Author
 
 - [[Opening Outline]] · S · 577
-- [[Story Guide]] · S · 297
+- [[Story Guide]] · S · 382
 - [[The Padawan]] · S · 196
 
 ## Technology
@@ -352,7 +354,7 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault,
 - [[Bothawui]] · X · 112
 - [[Brentaal]] · L · 117
 - [[Chandrila]] · L · 94
-- [[Columex]] · X · 91
+- [[Columex]] · X · 325
 - [[Corellia]] · X · 154
 - [[Coronet City]] · L · 94
 - [[Coruscant]] · X · 178
