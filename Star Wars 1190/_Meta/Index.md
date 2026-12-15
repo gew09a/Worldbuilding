@@ -249,14 +249,14 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault,
 
 ## Story
 
-- [[Story Situation]] · S · 119 · always
+- [[Story Situation]] · S · 122 · always
 
 ## Story/Background
 
 - [[Fall of Columex]] · S · 100
 - [[Hold Order]] · S · 98
 - [[Lantillies Convoy]] · S · 86
-- [[Retaking of Columex]] · S · 106
+- [[Retaking of Columex]] · S · 144
 
 ## Story/Forces
 
@@ -264,10 +264,11 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault,
 - [[Brask Militia]] · S · 87
 - [[Clan Dhoruun]] · S · 129
 - [[Columex Vanguard]] · S · 125
-- [[Taanab Rifles]] · S · 113
+- [[Taanab Rifles]] · S · 154
 
 ## Story/People
 
+- [[Aidren Voss]] · S · 246 · always
 - [[Baniss Drel]] · S · 84
 - [[Dav Merrow]] · S · 98
 - [[Hesk Varan]] · S · 147
@@ -278,7 +279,7 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault,
 - [[Sael Karrow]] · S · 118
 - [[Sola Tarn]] · S · 104
 - [[Tav Kre'lya]] · S · 85
-- [[Toren Hallik]] · S · 190
+- [[Toren Hallik]] · S · 194
 - [[Yaru Senn]] · S · 93
 
 ## Story/Places
@@ -299,9 +300,8 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault,
 
 ## Story/_Author
 
-- [[Opening Outline]] · S · 577
-- [[Story Guide]] · S · 382
-- [[The Padawan]] · S · 196
+- [[Opening Outline]] · S · 566
+- [[Story Guide]] · S · 409
 
 ## Technology
 
