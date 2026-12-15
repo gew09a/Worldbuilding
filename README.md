@@ -4,7 +4,7 @@ Obsidian vaults used as lorebooks for the [Writing App](https://github.com/gew09
 
 | Folder | World |
 |---|---|
-| `Star Wars 1190` | The Star Wars galaxy about 1190 BBY, in the back half of the Legends New Sith Wars. 340 notes: the world, plus a `Story` folder of notes for one particular plot. A personal setting built on Legends, not an attempt at official canon. |
+| `Star Wars 1190` | The Star Wars galaxy about 1190 BBY, in the back half of the Legends New Sith Wars. 341 notes: the world, plus a `Story` folder of notes for one particular plot. A personal setting built on Legends, not an attempt at official canon. |
 
 ## Get the files
 

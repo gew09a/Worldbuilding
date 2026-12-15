@@ -300,8 +300,9 @@ Basis marks: L = Legends, X = extrapolated from Legends, N = new for this vault,
 
 ## Story/_Author
 
+- [[Future Path]] · S · 978
 - [[Opening Outline]] · S · 566
-- [[Story Guide]] · S · 409
+- [[Story Guide]] · S · 468
 
 ## Technology
 
